@@ -43,40 +43,6 @@ class Dhurjati:
 <!-- RESEARCH:END -->
 
 <!-- FEATURED:START -->
-## 🌟 Featured: PentestApp
-
-<a href="https://github.com/DHURJATI-JS/pentestapp-ai-penetration-testing"><img src="https://repository-images.githubusercontent.com/1475420448/6532388f-670d-47a0-af9f-3a10d296f049" alt="PentestApp" width="100%"></a>
-
-<table>
-<tr>
-<td width="60%" valign="top">
-
-<p><b>PentestApp is a self-hosted, AI-assisted web application penetration testing tool. It performs vulnerability scanning, including checks for security headers, rate limiting, CSRF, and malware. It also includes Locust-based load testing and an isolated AI chat feature for analyzing findings.</b></p>
-<ul>
-<li>AI-assisted vulnerability scanning with explanations.</li>
-<li>Isolated AI chat for project-specific findings.</li>
-<li>Locust load testing with Chart.js graphs.</li>
-<li>Scope guard to prevent testing unauthorized sites.</li>
-<li>Sentinel to protect the user&#x27;s machine from hostile targets.</li>
-</ul>
-
-<a href="https://github.com/DHURJATI-JS/pentestapp-ai-penetration-testing"><img src="https://img.shields.io/badge/View%20the%20code-pentestapp--ai--penetration--testing-7aa2f7?style=for-the-badge&logo=github" alt="View the code"></a>
-
-</td>
-<td width="40%" valign="top" align="center">
-
-<b>Built with</b><br><br>
-
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-
-<br><br>
-<sub>⭐ 2 · MIT</sub>
-
-</td>
-</tr>
-</table>
-
----
 <!-- FEATURED:END -->
 
 <!-- SPOTLIGHT:START -->
@@ -88,10 +54,10 @@ class Dhurjati:
 <tr>
 <td width="50%" valign="top">
 <h3>🆕 Latest work</h3>
-<a href="https://github.com/DHURJATI-JS/my-website"><img src="https://repository-images.githubusercontent.com/1458393520/809f89fe-790a-4a90-b5eb-dfd83519481d" alt="AI-curated portfolio" width="100%"></a>
-<h4><a href="https://github.com/DHURJATI-JS/my-website">✨ AI-curated portfolio</a></h4>
-My portfolio site: an AI reads every README, sorts each project into social impact or industry, writes the summary, and keeps it all up to date automatically.<br><br>
-<sub>🕒 Updated 28 Nov 2026 · ⭐ 5</sub>
+<a href="https://github.com/DHURJATI-JS/safe-reporting-ai-police-training-game"><img src="https://repository-images.githubusercontent.com/1476261745/764a494c-c455-4298-a3af-0f86fbb8c14a" alt="Safe Reporting AI Police Training Game" width="100%"></a>
+<h4><a href="https://github.com/DHURJATI-JS/safe-reporting-ai-police-training-game">Safe Reporting AI Police Training Game</a></h4>
+Safe Reporting is a 3D AI role-play game designed to train police officers in handling abuse reports.<br><br>
+<sub>🕒 Updated 29 Nov 2026 · ⭐ 1</sub>
 </td>
 <td width="50%" valign="top">
 <h3>🔥 Most popular</h3>
@@ -236,6 +202,23 @@ Webcam fingerspelling (ISL/ASL) and printed-letter OCR to text, with user-taught
 </td>
 </tr>
 </table>
+
+### 🎮 Games
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/DHURJATI-JS/safe-reporting-ai-police-training-game">🔹 Safe Reporting AI Police Training Game</a></h3>
+Safe Reporting is a 3D AI role-play game designed to train police officers in handling abuse reports. Players navigate scenarios, interacting with AI-powered characters and receiving scores based on their performance.<br><br>
+<img src="https://img.shields.io/badge/3D%20Game-1a1b27?style=flat-square" alt="3D Game"> <img src="https://img.shields.io/badge/Gemma-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemma"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Browser--based-1a1b27?style=flat-square" alt="Browser-based">
+</td>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/DHURJATI-JS/whos-lying-ai-police-training-game">🔹 Who&#x27;s Lying? Police Training Game</a></h3>
+Who&#x27;s Lying? is a 3D AI role-play game designed to train police command in interviewing techniques. Players investigate scenarios with conflicting witness accounts, asking open questions to identify liars and exaggerators.<br><br>
+<img src="https://img.shields.io/badge/3D%20Game-1a1b27?style=flat-square" alt="3D Game"> <img src="https://img.shields.io/badge/Gemma-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemma"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+</td>
+</tr>
+</table>
 <!-- PROJECTS:END -->
 
 <p align="center"><a href="https://github.com/DHURJATI-JS?tab=repositories"><b>See all repositories →</b></a></p>
@@ -267,7 +250,7 @@ Webcam fingerspelling (ISL/ASL) and printed-letter OCR to text, with user-taught
 <!-- STACK:START -->
 **Also used in my projects**
 
-<img src="https://img.shields.io/badge/ClamAV-1a1b27?style=for-the-badge" alt="ClamAV"> <img src="https://img.shields.io/badge/Qwen-1a1b27?style=for-the-badge" alt="Qwen">
+<img src="https://img.shields.io/badge/3D%20Game-1a1b27?style=for-the-badge" alt="3D Game"> <img src="https://img.shields.io/badge/Browser--based-1a1b27?style=for-the-badge" alt="Browser-based"> <img src="https://img.shields.io/badge/ClamAV-1a1b27?style=for-the-badge" alt="ClamAV"> <img src="https://img.shields.io/badge/Qwen-1a1b27?style=for-the-badge" alt="Qwen">
 <!-- STACK:END -->
 
 ---
