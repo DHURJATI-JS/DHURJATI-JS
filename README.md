@@ -55,10 +55,10 @@ class Dhurjati:
 <tr>
 <td width="50%" valign="top">
 <h3>🆕 Latest work</h3>
-<a href="https://github.com/DHURJATI-JS/safe-reporting-ai-police-training-game"><img src="https://repository-images.githubusercontent.com/1476261745/764a494c-c455-4298-a3af-0f86fbb8c14a" alt="Safe Reporting AI Police Training Game" width="100%"></a>
-<h4><a href="https://github.com/DHURJATI-JS/safe-reporting-ai-police-training-game">Safe Reporting AI Police Training Game</a></h4>
-Safe Reporting is a 3D AI role-play game designed to train police officers in handling abuse reports.<br><br>
-<sub>🕒 Updated 29 Nov 2026 · ⭐ 1</sub>
+<a href="https://github.com/DHURJATI-JS/my-website"><img src="https://repository-images.githubusercontent.com/1458393520/809f89fe-790a-4a90-b5eb-dfd83519481d" alt="AI-curated portfolio" width="100%"></a>
+<h4><a href="https://github.com/DHURJATI-JS/my-website">✨ AI-curated portfolio</a></h4>
+My portfolio site: an AI reads every README, sorts each project into social impact or industry, writes the summary, and keeps it all up to date automatically.<br><br>
+<sub>🕒 Updated 30 Nov 2026 · ⭐ 5</sub>
 </td>
 <td width="50%" valign="top">
 <h3>🔥 Most popular</h3>
