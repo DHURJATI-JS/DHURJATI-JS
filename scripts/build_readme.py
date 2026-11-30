@@ -18,7 +18,8 @@ every public repo) and /api/research, and rewrites these marked regions of READM
                                                       project and the most popular one (stars,
                                                       then forks). Rebuilt on every run, so it
                                                       follows your latest work every day.
-  <!-- PROJECTS:START --> ... <!-- PROJECTS:END -->   project cards, grouped like the site (your own
+  <!-- PROJECTS:START --> ... <!-- PROJECTS:END -->   project cards, each with the repo's social preview
+                                                      picture, grouped like the site (your own
                                                       categories from the site's /admin, e.g. Games,
                                                       get their own group), "Other" always last
   <!-- STACK:START -->    ... <!-- STACK:END -->      tools used in projects that the
@@ -192,6 +193,16 @@ def short_title(project: dict) -> str:
     return title.split(":", 1)[0].strip() if ":" in title else title
 
 
+def card_picture(project: dict, url: str, alt: str) -> str:
+    """The repo's social preview (the site's card picture: GitHub social preview, else the README's
+    first picture, else a generated card), linked to the repo. "" if the site has none."""
+    banner = str(project.get("banner") or "")
+    banner = safe_link(SITE + banner if banner.startswith("/") else banner)
+    if not banner:
+        return ""
+    return f'<a href="{html.escape(url)}"><img src="{banner}" alt="{alt}" width="100%"></a>\n'
+
+
 def render_card(project: dict, override: dict | None, width: int) -> str:
     url = project.get("html_url") or f"https://github.com/{OWNER}/{project['name']}"
     if override:
@@ -205,6 +216,7 @@ def render_card(project: dict, override: dict | None, width: int) -> str:
         blurb = html.escape(first_sentences(project.get("summary") or project.get("description") or ""))
         badges = " ".join(badge(k, fallback_label=orig) for k, orig in card_tech(project))
     return (f'<td width="{width}%" valign="top">\n'
+            f'{card_picture(project, url, name)}'
             f'<h3><a href="{html.escape(url)}">{emoji} {name}</a></h3>\n'
             f'{blurb}<br><br>\n{badges}\n</td>')
 
