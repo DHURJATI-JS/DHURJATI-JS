@@ -80,11 +80,13 @@ Elvin is a local-first autonomous coding agent designed to plan, write, test, an
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/DHURJATI-JS/pentestapp-ai-penetration-testing"><img src="https://repository-images.githubusercontent.com/1475420448/6532388f-670d-47a0-af9f-3a10d296f049" alt="PentestApp" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/pentestapp-ai-penetration-testing">✨ PentestApp</a></h3>
 PentestApp is a self-hosted, AI-assisted web application penetration testing tool. It performs vulnerability scanning, including checks for security headers, rate limiting, CSRF, and malware.<br><br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/DHURJATI-JS/deminic-agentic-ai"><img src="https://repository-images.githubusercontent.com/1471085492/492162fe-437e-425f-9924-71ec9a9eccc3" alt="Deminic" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/deminic-agentic-ai">✨ Deminic</a></h3>
 Deminic is a private, self-hosted agentic AI designed to automate tasks for life, business, and coding. It runs locally using Gemma or Qwen, leveraging external models like Claude when necessary.<br><br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector"> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
@@ -92,11 +94,13 @@ Deminic is a private, self-hosted agentic AI designed to automate tasks for life
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/DHURJATI-JS/elvin-autonomous-coding-agent"><img src="https://repository-images.githubusercontent.com/1462199972/cd2d0b93-c4a7-4b91-9212-9c4206632f05" alt="Elvin" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/elvin-autonomous-coding-agent">✨ Elvin</a></h3>
 Elvin is a local-first autonomous coding agent designed to plan, write, test, and fix code.<br><br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Gemma-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemma"> <img src="https://img.shields.io/badge/Qwen-1a1b27?style=flat-square" alt="Qwen">
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/DHURJATI-JS/podcast-qa-studio"><img src="https://repository-images.githubusercontent.com/1461077180/604478a6-39ac-4811-b4c7-f90fb0ec61ff" alt="Podcast Q&amp;A Studio" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/podcast-qa-studio">✨ Podcast Q&amp;A Studio</a></h3>
 Podcast Q&amp;A Studio is an AI-powered tool designed to assist in podcast production. It helps users write, check, and time podcast questions, or provides mock interviews with coaching.<br><br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector"> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
@@ -104,11 +108,13 @@ Podcast Q&amp;A Studio is an AI-powered tool designed to assist in podcast produ
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/DHURJATI-JS/employee-management-system"><img src="https://repository-images.githubusercontent.com/1440901640/c0af32fe-d9aa-4e38-ac30-a882ffc8fd63" alt="Deminic EMS" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/employee-management-system">🏢 Deminic EMS</a></h3>
 An AI employee management system that runs on the company's own machine, so company data never leaves the building: hiring with AI CV reading, attendance, payroll, tasks, video meetings, chat and ID checks. Local Gemma 3 on vLLM, or Claude.<br><br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" alt="vLLM"> <img src="https://img.shields.io/badge/Gemma%203-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemma 3">
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/DHURJATI-JS/IronPulse-AI-assisted-gym-management"><img src="https://repository-images.githubusercontent.com/1456440160/bd19b652-f34f-4c91-872a-ada27298d2fe" alt="IronPulse" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/IronPulse-AI-assisted-gym-management">🏋️ IronPulse</a></h3>
 Gym management with an AI coach on top: memory and live voice, gym and branch management, payroll, a gym shop, live chat for members and health safety checks.<br><br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL + pgvector"> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"> <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
@@ -116,11 +122,13 @@ Gym management with an AI coach on top: memory and live voice, gym and branch ma
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/DHURJATI-JS/ai-cost-estimator-from-drawings"><img src="https://repository-images.githubusercontent.com/1452674698/d6f738b3-a0f2-45db-a38a-b71d88bdb09c" alt="StartupOS" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/ai-cost-estimator-from-drawings">📐 StartupOS</a></h3>
 AI cost estimates from machine drawings, inside a self-hosted workspace for startups: bookings with WhatsApp reminders, inventory alerts and a client portal.<br><br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Gemma-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemma"> <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude">
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/DHURJATI-JS/agentic-world-simulator"><img src="https://repository-images.githubusercontent.com/1452312837/10b164fb-f8b2-4c07-8e93-e68348dfeb5f" alt="Agentic World Simulator" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/agentic-world-simulator">🌍 Agentic World Simulator</a></h3>
 Test a startup's strategy in a simulated world: agent-based consumers, companies and traders on a 3D globe, calibrated to live data, with Monte Carlo forecasts and daily AI insights.<br><br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL + pgvector"> <img src="https://img.shields.io/badge/Server--Sent%20Events-1a1b27?style=flat-square" alt="Server-Sent Events"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
@@ -128,11 +136,13 @@ Test a startup's strategy in a simulated world: agent-based consumers, companies
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/DHURJATI-JS/school-and-tutorials-management-MVP"><img src="https://repository-images.githubusercontent.com/1448195629/53d82f8e-d1c8-4faa-8cfa-59cca37a0972" alt="ClassNest" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/school-and-tutorials-management-MVP">🎓 ClassNest</a></h3>
 School and tuition-centre management: live classes with recording, RAG-generated notes and tests, and an AI tutor that answers from paused video frames.<br><br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" alt="vLLM"> <img src="https://img.shields.io/badge/Gemma%203-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemma 3"> <img src="https://img.shields.io/badge/Tesseract-3c3c3c?style=flat-square" alt="Tesseract">
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/DHURJATI-JS/vulnerability-detector"><img src="https://repository-images.githubusercontent.com/1458979220/35a7072a-7c9e-43df-8b1d-bbe7fdc6af11" alt="Vulnerability Detector" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/vulnerability-detector">🛡️ Vulnerability Detector</a></h3>
 Find vulnerable Python dependencies before they find you: real OSV.dev advisories, a local Gemma review with a Claude fallback, and every upgrade re-verified.<br><br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
@@ -140,11 +150,13 @@ Find vulnerable Python dependencies before they find you: real OSV.dev advisorie
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/DHURJATI-JS/cardvault"><img src="https://repository-images.githubusercontent.com/1445524179/904af4d1-c9b2-49f6-8e03-741b6c92c115" alt="CardVault" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/cardvault">📇 CardVault</a></h3>
 A local visiting-card scanner: OpenCV straightens the photo, Apple Vision reads it, Gemma pulls out the contact, and pgvector powers typo-tolerant search.<br><br>
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/Apple%20Vision-000000?style=flat-square&logo=apple&logoColor=white" alt="Apple Vision"> <img src="https://img.shields.io/badge/Gemma-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemma"> <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector">
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/DHURJATI-JS/miniytapp"><img src="https://repository-images.githubusercontent.com/1208565770/d151d91b-f762-4bcf-9000-0b354a24937d" alt="YT Mini" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/miniytapp">🎬 YT Mini</a></h3>
 AI video intelligence: summaries from key frames plus Whisper captions, streamed live over Socket.IO, rate-limited and CSRF-protected, and stress-tested with Locust.<br><br>
 <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"> <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white" alt="Whisper"> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"> <img src="https://img.shields.io/badge/Locust-2E7D32?style=flat-square" alt="Locust">
@@ -152,11 +164,13 @@ AI video intelligence: summaries from key frames plus Whisper captions, streamed
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/DHURJATI-JS/ai-server-v2"><img src="https://repository-images.githubusercontent.com/1458999471/16571a3e-80d2-4e23-b391-5aa33da8d74f" alt="AI Server v2" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/ai-server-v2">🖥️ AI Server v2</a></h3>
 One OpenAI-compatible link for two GPU PCs with automatic failover. It asks for the other PC's IP at boot, starts everything at logon and is reachable through a Cloudflare tunnel. (<a href="https://github.com/DHURJATI-JS/Ai-server">v1</a>)<br><br>
 <img src="https://img.shields.io/badge/llama.cpp-1a1b27?style=flat-square" alt="llama.cpp"> <img src="https://img.shields.io/badge/Gemma%203-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemma 3"> <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell"> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare">
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/DHURJATI-JS/my-website"><img src="https://repository-images.githubusercontent.com/1458393520/809f89fe-790a-4a90-b5eb-dfd83519481d" alt="AI-curated portfolio" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/my-website">✨ AI-curated portfolio</a></h3>
 My portfolio site: an AI reads every README, sorts each project into social impact or industry, writes the summary, and keeps it all up to date automatically.<br><br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Jinja2-B41717?style=flat-square&logo=jinja&logoColor=white" alt="Jinja2"> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"> <img src="https://img.shields.io/badge/GitHub%20API-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub API">
@@ -169,16 +183,19 @@ My portfolio site: an AI reads every README, sorts each project into social impa
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/DHURJATI-JS/satark-local-llm-scam-detector"><img src="https://repository-images.githubusercontent.com/1468484630/3aaa5edb-0ec6-4f02-9b89-1315cff58441" alt="Satark" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/satark-local-llm-scam-detector">💡 Satark</a></h3>
 Satark is a local-first AI tool designed to detect scams in India. It analyzes messages, links, screenshots, and second-hand prices using Gemma 3, running entirely on the user&#x27;s hardware.<br><br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector"> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/DHURJATI-JS/kisansetu-farmers-webapp"><img src="https://repository-images.githubusercontent.com/1463514836/f1c3577f-650d-4a9d-87fd-a0fc5799b81a" alt="KisanSetu" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/kisansetu-farmers-webapp">💡 KisanSetu</a></h3>
 KisanSetu is a web application designed to connect farm workers, owners, and buyers in India.<br><br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"> <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy">
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/DHURJATI-JS/critical-thinking-enhancer"><img src="https://repository-images.githubusercontent.com/1459304142/41a9fd15-b616-45a0-9df8-afdd2aa103b0" alt="Critical Thinking Enhancer" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/critical-thinking-enhancer">💡 Critical Thinking Enhancer</a></h3>
 Critical Thinking Enhancer: a local-first cognitive trainer for student developers, with a talking Socratic AI coach, Qwen-coder challenges and hidden-bug hunts in your own code.<br><br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
@@ -186,16 +203,19 @@ Critical Thinking Enhancer: a local-first cognitive trainer for student develope
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/DHURJATI-JS/AuraMind"><img src="https://repository-images.githubusercontent.com/1449718210/c760eb4b-ed29-4603-8f37-b5db2154110b" alt="AuraMind" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/AuraMind">🧩 AuraMind</a></h3>
 An AI companion for intrusive thoughts, OCD and anxiety: thought dissection, an ERP urge-delay coach and an encrypted thought journal.<br><br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Gemma-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemma"> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/DHURJATI-JS/mindfulness"><img src="https://repository-images.githubusercontent.com/1442642352/29baa7a7-f228-4281-9eee-b8478fe1c344" alt="Mindy" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/mindfulness">🌼 Mindy</a></h3>
 A companion for people living with dementia: a friendly animated face, reminders, stories and games, face or fingerprint login, and caregiver alerts.<br><br>
 <img src="https://img.shields.io/badge/Gemma%203-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemma 3"> <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" alt="vLLM"> <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO">
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/DHURJATI-JS/ocr-alphabet-detection"><img src="https://repository-images.githubusercontent.com/1458483289/bff7fca6-fcd5-4ca3-842b-1433256bb335" alt="Fingerspelling OCR" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/ocr-alphabet-detection">🤟 Fingerspelling OCR</a></h3>
 Webcam fingerspelling (ISL/ASL) and printed-letter OCR to text, with user-taught signs. <i>Still in development.</i><br><br>
 <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square" alt="MediaPipe"> <img src="https://img.shields.io/badge/Tesseract-3c3c3c?style=flat-square" alt="Tesseract"> <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO">
@@ -208,11 +228,13 @@ Webcam fingerspelling (ISL/ASL) and printed-letter OCR to text, with user-taught
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/DHURJATI-JS/safe-reporting-ai-police-training-game"><img src="https://repository-images.githubusercontent.com/1476261745/764a494c-c455-4298-a3af-0f86fbb8c14a" alt="Safe Reporting AI Police Training Game" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/safe-reporting-ai-police-training-game">🔹 Safe Reporting AI Police Training Game</a></h3>
 Safe Reporting is a 3D AI role-play game designed to train police officers in handling abuse reports. Players navigate scenarios, interacting with AI-powered characters and receiving scores based on their performance.<br><br>
 <img src="https://img.shields.io/badge/3D%20Game-1a1b27?style=flat-square" alt="3D Game"> <img src="https://img.shields.io/badge/Gemma-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemma"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Browser--based-1a1b27?style=flat-square" alt="Browser-based">
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/DHURJATI-JS/whos-lying-ai-police-training-game"><img src="https://repository-images.githubusercontent.com/1476261183/eb37ff7f-8cd9-4e5e-9f09-85197e3e41b8" alt="Who&#x27;s Lying? Police Training Game" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/whos-lying-ai-police-training-game">🔹 Who&#x27;s Lying? Police Training Game</a></h3>
 Who&#x27;s Lying? is a 3D AI role-play game designed to train police command in interviewing techniques. Players investigate scenarios with conflicting witness accounts, asking open questions to identify liars and exaggerators.<br><br>
 <img src="https://img.shields.io/badge/3D%20Game-1a1b27?style=flat-square" alt="3D Game"> <img src="https://img.shields.io/badge/Gemma-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemma"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
