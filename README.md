@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://my-website-three-mu-29.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=760&lines=I+build+AI+products+that+run+on+my+own+hardware;FastAPI+%C2%B7+PostgreSQL+%C2%B7+pgvector+%C2%B7+Redis+%C2%B7+Docker;Gemma+on+llama.cpp%2C+vLLM+and+Ollama;Ideas%2C+problem+solving+and+backend+hardening+%E2%80%94+mine" alt="Typing intro">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=760&lines=I+build+AI+products+that+run+on+my+own+hardware;%22What+if%3F%22+%26+edge-case+reasoning+%E2%80%94+my+specialty;FastAPI+%C2%B7+PostgreSQL+%C2%B7+pgvector+%C2%B7+Redis+%C2%B7+Docker;Gemma+on+llama.cpp%2C+vLLM+and+Ollama;Ideas%2C+problem+solving+and+backend+hardening+%E2%80%94+mine" alt="Typing intro">
   </a>
 </p>
 
@@ -25,6 +25,7 @@
 ```python
 class Dhurjati:
     location   = "Panvel, India"
+    specialty  = "\"what if\" and edge-case reasoning: finding how a system can break before it does"
     builds     = "local-first AI products: the models run on my own GPUs and the data stays on the machine"
     focus      = ["backend engineering", "backend hardening", "stress & scrutiny testing", "systems thinking"]
     ai_stack   = ["Gemma 3", "llama.cpp", "vLLM", "Ollama", "pgvector RAG", "Claude API"]
@@ -33,7 +34,7 @@ class Dhurjati:
 
     def how_i_work(self):
         return ("I use AI tools like ChatGPT and Claude to build faster. "
-                "The thinking is mine: the ideas, finding and solving the problems, "
+                "The thinking is mine: the ideas, the what-ifs and edge cases, finding and solving the problems, "
                 "the backend hardening and the scrutiny testing.")
 ```
 
