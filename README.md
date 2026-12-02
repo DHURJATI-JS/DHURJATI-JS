@@ -33,9 +33,10 @@ class Dhurjati:
     works_on   = ["Linux (Arch)", "macOS", "Windows", "Docker"]
 
     def how_i_work(self):
-        return ("I use AI tools like ChatGPT and Claude to build faster. "
-                "The thinking is mine: the ideas, the what-ifs and edge cases, finding and solving the problems, "
-                "the backend hardening and the scrutiny testing.")
+        return ("I build alone, so I design each project and use AI coding tools, "
+                "mainly Claude Code, to write most of the code. The thinking is mine: "
+                "the ideas, the architecture, the what-ifs and edge cases, "
+                "finding and solving the problems, the backend hardening and the scrutiny testing.")
 ```
 
 ---
