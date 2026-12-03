@@ -100,7 +100,7 @@ Agentic Studio is a local AI-powered website builder that allows users to create
 <a href="https://github.com/DHURJATI-JS/elvin-autonomous-coding-agent"><img src="https://repository-images.githubusercontent.com/1462199972/cd2d0b93-c4a7-4b91-9212-9c4206632f05" alt="Elvin" width="100%"></a>
 <h4><a href="https://github.com/DHURJATI-JS/elvin-autonomous-coding-agent">Elvin</a></h4>
 Elvin is a local-first autonomous coding agent designed to plan, write, test, and fix code.<br><br>
-<sub>⭐ 9 stars · 🍴 1 fork</sub>
+<sub>⭐ 10 stars · 🍴 1 fork</sub>
 </td>
 </tr>
 </table>
