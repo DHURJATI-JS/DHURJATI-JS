@@ -34,6 +34,9 @@ beyond it.
 <img src="https://img.shields.io/badge/AI%20eval-27%2F27-22c55e?style=flat-square" alt="AI eval 27/27">
 <img src="https://img.shields.io/badge/cross--account%20leaks-0%20%2F%20835-22c55e?style=flat-square" alt="0 cross-account leaks in 835 checks">
 
+<br><br>
+<!-- STATS -->
+
 </td>
 </tr>
 </table>

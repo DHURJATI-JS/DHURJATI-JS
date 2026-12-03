@@ -25,6 +25,11 @@ every public repo) and /api/research, and rewrites these marked regions of READM
   <!-- STACK:START -->    ... <!-- STACK:END -->      tools used in projects that the
                                                       hand-written tech stack doesn't list yet
 
+Every project shows its stars and forks (linked to its stargazers / forks page on GitHub): live
+counts from GitHub's public API, read with the workflow's built-in GITHUB_TOKEN (no personal token);
+if GitHub can't be reached, the site's numbers are used. A hand-written featured block can show them
+too: put <!-- STATS --> where the line should go.
+
 Projects listed in readme/overrides.json keep their hand-written name, emoji, text and badges.
 New public projects get a card from the site's AI summary, at the top of their group.
 Hidden and private projects never appear (the site only publishes public, visible repos).
@@ -33,7 +38,8 @@ Uses only the Python standard library. Runs on GitHub Actions (.github/workflows
 it only commits when the README actually changed. The site needs no token for any of this.
 
     python scripts/build_readme.py                  # update README.md in place
-    python scripts/build_readme.py --source x.json  # use a saved /api/projects response
+    python scripts/build_readme.py --source x.json  # use a saved /api/projects response (offline:
+                                                    # its own star/fork counts, GitHub isn't asked)
     python scripts/build_readme.py --research-source r.json   # use a saved /api/research response
 """
 from __future__ import annotations
@@ -41,6 +47,7 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import os
 import re
 import sys
 import time
@@ -56,6 +63,7 @@ SITE = "https://my-website-three-mu-29.vercel.app"
 API = f"{SITE}/api/projects"
 RESEARCH_API = f"{SITE}/api/research"
 OWNER = "DHURJATI-JS"
+GITHUB_REPOS_API = f"https://api.github.com/users/{OWNER}/repos"  # public repos only
 
 # canonical key -> (label, colour, simple-icons logo or "")
 BADGES: dict[str, tuple[str, str, str]] = {
@@ -193,6 +201,26 @@ def short_title(project: dict) -> str:
     return title.split(":", 1)[0].strip() if ":" in title else title
 
 
+def plural(n: int, word: str) -> str:
+    return f"{n} {word}{'' if n == 1 else 's'}"
+
+
+def star_fork(project: dict) -> tuple[int, int]:
+    def num(key: str) -> int:
+        try:
+            return max(0, int(project.get(key) or 0))
+        except (TypeError, ValueError):
+            return 0
+    return num("stars"), num("forks")
+
+
+def stats_html(project: dict, url: str) -> str:
+    """⭐ N stars · 🍴 N forks, linked to the repo's stargazers and forks pages (url: already escaped)."""
+    stars, forks = star_fork(project)
+    return (f'⭐ <a href="{url}/stargazers">{plural(stars, "star")}</a> · '
+            f'🍴 <a href="{url}/forks">{plural(forks, "fork")}</a>')
+
+
 def card_picture(project: dict, url: str, alt: str) -> str:
     """The repo's social preview (the site's card picture: GitHub social preview, else the README's
     first picture, else a generated card), linked to the repo. "" if the site has none."""
@@ -218,6 +246,7 @@ def render_card(project: dict, override: dict | None, width: int) -> str:
     return (f'<td width="{width}%" valign="top">\n'
             f'{card_picture(project, url, name)}'
             f'<h3><a href="{html.escape(url)}">{emoji} {name}</a></h3>\n'
+            f'<sub>{stats_html(project, html.escape(url))}</sub><br><br>\n'
             f'{blurb}<br><br>\n{badges}\n</td>')
 
 
@@ -279,7 +308,8 @@ def render_projects(projects: list[dict], cfg: dict) -> tuple[str, int]:
         for p in sorted(more, key=lambda p: p.get("created_at") or "", reverse=True):
             url = p.get("html_url") or f"https://github.com/{OWNER}/{p['name']}"
             text = first_sentences(p.get("summary") or p.get("description") or "", 140)
-            lines.append(f"- [**{short_title(p)}**]({url}) · {text}".rstrip(" ·"))
+            lines.append(f"- [**{short_title(p)}**]({url}) <sub>{stats_html(p, html.escape(url))}</sub> · {text}"
+                         .rstrip(" ·"))
         parts.append("### 🧰 More projects\n\n" + "\n".join(lines))
         count += len(more)
 
@@ -302,8 +332,10 @@ def safe_link(url: str) -> str:
     return html.escape(url, quote=True) if re.match(r"^https?://", url, re.I) else ""
 
 
-def render_research(items: list[dict], public_names: set[str], cfg: dict) -> str:
-    """One big full-width card per research-grade project, validators first. "" = show nothing."""
+def render_research(items: list[dict], public_names: set[str], cfg: dict,
+                    by_name: dict[str, dict] | None = None) -> str:
+    """One big full-width card per research-grade project, validators first. "" = show nothing.
+    by_name: the site's projects by lower-case name, for their stars and forks."""
     overrides = {k.lower(): v for k, v in cfg.get("projects", {}).items()}
     cards = []
     for item in items:
@@ -320,6 +352,9 @@ def render_research(items: list[dict], public_names: set[str], cfg: dict) -> str
                  f'<h3><a href="{url}">🔬 {title}</a> '
                  f'<img src="https://img.shields.io/badge/Research--grade-validated-0f766e?style=flat-square" '
                  f'alt="Research-grade, validated"></h3>']
+        project = (by_name or {}).get(name.lower())
+        if project:
+            lines.append(f"<sub>{stats_html(project, url)}</sub><br><br>")
         if item.get("topic"):
             lines.append(f'<b>Research topic:</b> {html.escape(item["topic"])}<br><br>')
         lines.append(f"✅ <b>Validated by ({len(validators)})</b>")
@@ -383,6 +418,44 @@ def fetch_json(url: str) -> object:
         return json.load(resp)
 
 
+def fetch_counts() -> dict[str, tuple[int, int]]:
+    """{repo name (lower case): (stars, forks)} for my public repos, live from GitHub's API (the site's
+    copy is only as fresh as its last sync). On GitHub Actions this uses the workflow's built-in
+    GITHUB_TOKEN (read-only use here; nothing to set up, no personal token); without it the anonymous
+    limit (60 calls an hour) is plenty for one call per run. Raises on any problem."""
+    headers = {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28",
+               "User-Agent": "profile-readme-builder"}
+    token = os.environ.get("GITHUB_TOKEN", "").strip()
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    counts: dict[str, tuple[int, int]] = {}
+    for page in range(1, 11):  # 100 a page
+        query = urllib.parse.urlencode({"type": "owner", "per_page": 100, "page": page})
+        req = urllib.request.Request(f"{GITHUB_REPOS_API}?{query}", headers=headers)
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            batch = json.load(resp)
+        if not isinstance(batch, list):
+            raise ValueError("unexpected GitHub response")
+        for repo in batch:
+            if isinstance(repo, dict) and repo.get("name") and not repo.get("private"):
+                counts[str(repo["name"]).lower()] = (max(0, int(repo.get("stargazers_count") or 0)),
+                                                     max(0, int(repo.get("forks_count") or 0)))
+        if len(batch) < 100:
+            break
+    return counts
+
+
+def apply_counts(projects: list[dict], counts: dict[str, tuple[int, int]]) -> int:
+    """Use GitHub's live star/fork counts where it has them (the site's numbers stay for the rest)."""
+    updated = 0
+    for p in projects:
+        live = counts.get(str(p["name"]).lower())
+        if live:
+            p["stars"], p["forks"] = live
+            updated += 1
+    return updated
+
+
 def load_research(source: str | None) -> list[dict]:
     """The site's research-grade projects ([] while its research section is OFF)."""
     if source:
@@ -396,7 +469,7 @@ def load_research(source: str | None) -> list[dict]:
 
 
 # ----------------------------------------------------------------- spotlight --
-def _spot_card(project: dict, override: dict | None, label: str, meta: str) -> str:
+def _spot_card(project: dict, override: dict | None, label: str, lead: str = "") -> str:
     url = safe_link(project.get("html_url")) or f"https://github.com/{OWNER}/{html.escape(project['name'])}"
     if override:
         emoji = override.get("emoji", "")
@@ -412,7 +485,7 @@ def _spot_card(project: dict, override: dict | None, label: str, meta: str) -> s
     if banner:
         lines.append(f'<a href="{url}"><img src="{banner}" alt="{name}" width="100%"></a>')
     lines += [f'<h4><a href="{url}">{(emoji + " ") if emoji else ""}{name}</a></h4>', f"{blurb}<br><br>",
-              f"<sub>{meta}</sub>", "</td>"]
+              f"<sub>{lead + ' · ' if lead else ''}{stats_html(project, url)}</sub>", "</td>"]
     return "\n".join(lines)
 
 
@@ -427,15 +500,10 @@ def render_spotlight(projects: list[dict], cfg: dict) -> str:
                                          p.get("updated_at") or ""), reverse=True)
     popular = next((p for p in ranked if p is not latest), None)
 
-    def plural(n: int, word: str) -> str:
-        return f"{n} {word}{'' if n == 1 else 's'}"
-
     cells = [_spot_card(latest, overrides.get(latest["name"].lower()), "🆕 Latest work",
-                        f"🕒 Updated {nice_date((latest.get('updated_at') or '')[:10])} · ⭐ {int(latest.get('stars') or 0)}")]
+                        f"🕒 Updated {nice_date((latest.get('updated_at') or '')[:10])}")]
     if popular:
-        stars, forks = int(popular.get("stars") or 0), int(popular.get("forks") or 0)
-        cells.append(_spot_card(popular, overrides.get(popular["name"].lower()), "🔥 Most popular",
-                                f"⭐ {plural(stars, 'star')}" + (f" · 🍴 {plural(forks, 'fork')}" if forks else "")))
+        cells.append(_spot_card(popular, overrides.get(popular["name"].lower()), "🔥 Most popular"))
     return ("## 🔦 Spotlight\n\n<sub>Refreshed every day from my portfolio site.</sub>\n\n<table>\n<tr>\n"
             + "\n".join(cells) + "\n</tr>\n</table>\n\n---")
 
@@ -460,7 +528,9 @@ def render_featured(projects: list[dict], choice: object, cfg: dict) -> object:
     if FEATURED_DIR.is_dir():  # a hand-written block wins (matched by file name, never built from input)
         for path in sorted(FEATURED_DIR.glob("*.md")):
             if path.stem.lower() == name.lower():
-                return path.read_text(encoding="utf-8").strip()
+                url = safe_link(project.get("html_url")) or f"https://github.com/{OWNER}/{html.escape(project['name'])}"
+                return (path.read_text(encoding="utf-8").strip()
+                        .replace("<!-- STATS -->", f"<sub>{stats_html(project, url)}</sub>"))
 
     override = {k.lower(): v for k, v in cfg.get("projects", {}).items()}.get(name.lower()) or {}
     url = safe_link(project.get("html_url")) or f"https://github.com/{OWNER}/{html.escape(project['name'])}"
@@ -481,7 +551,7 @@ def render_featured(projects: list[dict], choice: object, cfg: dict) -> object:
     if homepage:
         buttons.append(f'<a href="{homepage}"><img src="https://img.shields.io/badge/Live%20demo-open-bb9af7'
                        f'?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo"></a>')
-    facts = [f"⭐ {int(project.get('stars') or 0)}"]
+    facts = [stats_html(project, url)]
     if project.get("license"):
         facts.append(html.escape(str(project["license"])))
 
@@ -521,6 +591,14 @@ def main() -> int:
         print(f"Could not load projects ({exc}); README left unchanged.")
         return 0
 
+    if not args.source:  # a saved response (--source) keeps its own counts: no network
+        try:
+            counts = fetch_counts()
+        except Exception as exc:  # noqa: BLE001 - GitHub hiccup: the site's star/fork numbers are used
+            print(f"Could not load live star/fork counts from GitHub ({exc}); using the site's numbers.")
+        else:
+            print(f"Live star/fork counts from GitHub for {apply_counts(projects, counts)} projects.")
+
     cfg = json.loads(OVERRIDES.read_text(encoding="utf-8"))
     text = README.read_text(encoding="utf-8")
     previous = len(re.findall(r'<td width="\d+%" valign="top">', text.split("<!-- PROJECTS:START -->")[-1]
@@ -545,7 +623,8 @@ def main() -> int:
         print(f"Could not load research projects ({exc}); research section left unchanged.")
     else:
         public_names = {p["name"].lower() for p in projects}
-        new_text = replace_region(new_text, "RESEARCH", render_research(research, public_names, cfg))
+        by_name = {p["name"].lower(): p for p in projects}
+        new_text = replace_region(new_text, "RESEARCH", render_research(research, public_names, cfg, by_name))
     if new_text == text:
         print("README already up to date.")
     else:
