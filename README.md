@@ -90,10 +90,10 @@ class Dhurjati:
 <tr>
 <td width="50%" valign="top">
 <h3>🆕 Latest work</h3>
-<a href="https://github.com/DHURJATI-JS/agentic-studio-autonomous-website-builder"><img src="https://repository-images.githubusercontent.com/1479528652/b15eb1ad-9a48-4ad6-8c22-54985235b189" alt="Agentic Studio" width="100%"></a>
-<h4><a href="https://github.com/DHURJATI-JS/agentic-studio-autonomous-website-builder">Agentic Studio</a></h4>
-Agentic Studio is a local AI-powered website builder that allows users to create websites by describing them in plain language.<br><br>
-<sub>🕒 Updated 1 Dec 2026 · ⭐ <a href="https://github.com/DHURJATI-JS/agentic-studio-autonomous-website-builder/stargazers">1 star</a> · 🍴 <a href="https://github.com/DHURJATI-JS/agentic-studio-autonomous-website-builder/forks">0 forks</a></sub>
+<a href="https://github.com/DHURJATI-JS/my-website"><img src="https://repository-images.githubusercontent.com/1458393520/809f89fe-790a-4a90-b5eb-dfd83519481d" alt="AI-curated portfolio" width="100%"></a>
+<h4><a href="https://github.com/DHURJATI-JS/my-website">✨ AI-curated portfolio</a></h4>
+My portfolio site: an AI reads every README, sorts each project into social impact or industry, writes the summary, and keeps it all up to date automatically.<br><br>
+<sub>🕒 Updated 3 Dec 2026 · ⭐ <a href="https://github.com/DHURJATI-JS/my-website/stargazers">5 stars</a> · 🍴 <a href="https://github.com/DHURJATI-JS/my-website/forks">0 forks</a></sub>
 </td>
 <td width="50%" valign="top">
 <h3>🔥 Most popular</h3>
