@@ -100,7 +100,7 @@ My portfolio site: an AI reads every README, sorts each project into social impa
 <a href="https://github.com/DHURJATI-JS/elvin-autonomous-coding-agent"><img src="https://repository-images.githubusercontent.com/1462199972/cd2d0b93-c4a7-4b91-9212-9c4206632f05" alt="Elvin" width="100%"></a>
 <h4><a href="https://github.com/DHURJATI-JS/elvin-autonomous-coding-agent">Elvin</a></h4>
 Elvin is a local-first autonomous coding agent designed to plan, write, test, and fix code.<br><br>
-<sub>⭐ <a href="https://github.com/DHURJATI-JS/elvin-autonomous-coding-agent/stargazers">10 stars</a> · 🍴 <a href="https://github.com/DHURJATI-JS/elvin-autonomous-coding-agent/forks">1 fork</a></sub>
+<sub>⭐ <a href="https://github.com/DHURJATI-JS/elvin-autonomous-coding-agent/stargazers">9 stars</a> · 🍴 <a href="https://github.com/DHURJATI-JS/elvin-autonomous-coding-agent/forks">1 fork</a></sub>
 </td>
 </tr>
 </table>
@@ -141,7 +141,7 @@ Deminic is a private, self-hosted agentic AI designed to automate tasks for life
 <td width="50%" valign="top">
 <a href="https://github.com/DHURJATI-JS/elvin-autonomous-coding-agent"><img src="https://repository-images.githubusercontent.com/1462199972/cd2d0b93-c4a7-4b91-9212-9c4206632f05" alt="Elvin" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/elvin-autonomous-coding-agent">✨ Elvin</a></h3>
-<sub>⭐ <a href="https://github.com/DHURJATI-JS/elvin-autonomous-coding-agent/stargazers">10 stars</a> · 🍴 <a href="https://github.com/DHURJATI-JS/elvin-autonomous-coding-agent/forks">1 fork</a></sub><br><br>
+<sub>⭐ <a href="https://github.com/DHURJATI-JS/elvin-autonomous-coding-agent/stargazers">9 stars</a> · 🍴 <a href="https://github.com/DHURJATI-JS/elvin-autonomous-coding-agent/forks">1 fork</a></sub><br><br>
 Elvin is a local-first autonomous coding agent designed to plan, write, test, and fix code.<br><br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Gemma-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemma"> <img src="https://img.shields.io/badge/Qwen-1a1b27?style=flat-square" alt="Qwen">
 </td>
