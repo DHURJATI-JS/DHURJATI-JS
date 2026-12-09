@@ -90,10 +90,10 @@ class Dhurjati:
 <tr>
 <td width="50%" valign="top">
 <h3>🆕 Latest work</h3>
-<a href="https://github.com/DHURJATI-JS/my-website"><img src="https://repository-images.githubusercontent.com/1458393520/809f89fe-790a-4a90-b5eb-dfd83519481d" alt="AI-curated portfolio" width="100%"></a>
-<h4><a href="https://github.com/DHURJATI-JS/my-website">✨ AI-curated portfolio</a></h4>
-My portfolio site: an AI reads every README, sorts each project into social impact or industry, writes the summary, and keeps it all up to date automatically.<br><br>
-<sub>🕒 Updated 3 Dec 2026 · ⭐ <a href="https://github.com/DHURJATI-JS/my-website/stargazers">5 stars</a> · 🍴 <a href="https://github.com/DHURJATI-JS/my-website/forks">0 forks</a></sub>
+<a href="https://github.com/DHURJATI-JS/fastapi-jinja-boilerplate"><img src="https://repository-images.githubusercontent.com/1490472897/cf5a6e8c-a48e-4f6e-8880-939a6f137aad" alt="FastAPI Jinja2 Boilerplate" width="100%"></a>
+<h4><a href="https://github.com/DHURJATI-JS/fastapi-jinja-boilerplate">FastAPI Jinja2 Boilerplate</a></h4>
+This is a secure-by-default boilerplate for building FastAPI applications with Jinja2 templating.<br><br>
+<sub>🕒 Updated 9 Dec 2026 · ⭐ <a href="https://github.com/DHURJATI-JS/fastapi-jinja-boilerplate/stargazers">1 star</a> · 🍴 <a href="https://github.com/DHURJATI-JS/fastapi-jinja-boilerplate/forks">0 forks</a></sub>
 </td>
 <td width="50%" valign="top">
 <h3>🔥 Most popular</h3>
@@ -305,6 +305,20 @@ Safe Reporting is a 3D AI role-play game designed to train police officers in ha
 <sub>⭐ <a href="https://github.com/DHURJATI-JS/whos-lying-ai-police-training-game/stargazers">1 star</a> · 🍴 <a href="https://github.com/DHURJATI-JS/whos-lying-ai-police-training-game/forks">0 forks</a></sub><br><br>
 Who&#x27;s Lying? is a 3D AI role-play game designed to train police command in interviewing techniques. Players investigate scenarios with conflicting witness accounts, asking open questions to identify liars and exaggerators.<br><br>
 <img src="https://img.shields.io/badge/3D%20Game-1a1b27?style=flat-square" alt="3D Game"> <img src="https://img.shields.io/badge/Gemma-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemma"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+</td>
+</tr>
+</table>
+
+### 🧩 Other
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/DHURJATI-JS/fastapi-jinja-boilerplate"><img src="https://repository-images.githubusercontent.com/1490472897/cf5a6e8c-a48e-4f6e-8880-939a6f137aad" alt="FastAPI Jinja2 Boilerplate" width="100%"></a>
+<h3><a href="https://github.com/DHURJATI-JS/fastapi-jinja-boilerplate">🔹 FastAPI Jinja2 Boilerplate</a></h3>
+<sub>⭐ <a href="https://github.com/DHURJATI-JS/fastapi-jinja-boilerplate/stargazers">1 star</a> · 🍴 <a href="https://github.com/DHURJATI-JS/fastapi-jinja-boilerplate/forks">0 forks</a></sub><br><br>
+This is a secure-by-default boilerplate for building FastAPI applications with Jinja2 templating. It includes features like rate limiting, CSRF protection, and integration with PostgreSQL, Redis, and ClamAV.<br><br>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Jinja2-B41717?style=flat-square&logo=jinja&logoColor=white" alt="Jinja2"> <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
 </td>
 </tr>
 </table>
