@@ -377,6 +377,21 @@ Who&#x27;s Lying? is a 3D AI role-play game designed to train police command in 
 
 ---
 
+## ⚖️ Disclaimer
+
+- **Not meant to hurt anyone.** My projects, and everything on this profile, are strictly not meant to hurt, offend or target any person, group, community, religion or culture, or anyone's sentiments. If something here upsets you, tell me and I'll review it and fix or remove it.
+- **Use at your own risk.** Everything is shared "as is", without any warranty. Whoever uses, runs, deploys, changes or relies on my code, apps or their output does so at their own risk, and the sole responsibility for that use lies with them. To the fullest extent the law allows, I am not responsible or liable for any loss, damage, claim or cost that comes from it, including data loss, security incidents, downtime, third-party bills or misuse.
+- **AI can be wrong.** Many of my projects use AI models, and their output can be inaccurate, incomplete, biased or out of date. Check it before you act on it. Nothing here is medical, mental-health, legal, financial or security advice, and no project replaces a qualified professional.
+- **Security tools need permission.** Use my security and testing tools only on systems you own or have written permission to test. Any misuse is solely the user's responsibility.
+- **Fictional content.** Names, people, characters, places and situations in my games and demos are fictional. Any resemblance to real people or events is a coincidence.
+- **Licences.** Each repository's own LICENSE decides how it may be used. Most are MIT-licensed, but some are proprietary or research-grade and not free to use.
+- **Libraries, models and services keep their licences.** Every library, framework, AI model, font, icon and service my projects use belongs to its owners and stays under its own licence and terms, which you must follow. My licences cover only my own work.
+- **Images and trademarks.** Images I did not make belong to their respective owners, including my profile picture of Leon S. Kennedy, a character from Capcom's *Resident Evil* series. I claim no ownership of them and use them only for non-commercial fan or illustrative purposes. Product names, logos and brands are trademarks of their owners, mentioned only to identify them, with no affiliation or endorsement implied. If you own something shown here and want it removed, email me and I'll take it down.
+- **Independent student projects.** These are my own student-built projects, not affiliated with or endorsed by any company, school or institution.
+- **Follow the law where you use them.** If you deploy any project, you are responsible for following the laws that apply to you, including privacy and data-protection laws.
+
+---
+
 <p align="center"><sub>All my projects are student-built and shared as-is, with no warranty or liability. Most are MIT-licensed; see each repo's LICENSE.</sub></p>
 
 <p align="center">
