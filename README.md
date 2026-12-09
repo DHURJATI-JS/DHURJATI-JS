@@ -379,7 +379,7 @@ Who&#x27;s Lying? is a 3D AI role-play game designed to train police command in 
 
 ## ⚖️ Disclaimer
 
-- **Not meant to hurt anyone.** My projects, and everything on this profile, are strictly not meant to hurt, offend or target any person, group, community, religion or culture, or anyone's sentiments. If something here upsets you, tell me and I'll review it and fix or remove it.
+- **Not meant to hurt anyone.** My projects, and everything on this profile, are strictly not meant to hurt, offend or target any person, group, community, religion or culture, or anyone's sentiments.
 - **Use at your own risk.** Everything is shared "as is", without any warranty. Whoever uses, runs, deploys, changes or relies on my code, apps or their output does so at their own risk, and the sole responsibility for that use lies with them. To the fullest extent the law allows, I am not responsible or liable for any loss, damage, claim or cost that comes from it, including data loss, security incidents, downtime, third-party bills or misuse.
 - **AI can be wrong.** Many of my projects use AI models, and their output can be inaccurate, incomplete, biased or out of date. Check it before you act on it. Nothing here is medical, mental-health, legal, financial or security advice, and no project replaces a qualified professional.
 - **Security tools need permission.** Use my security and testing tools only on systems you own or have written permission to test. Any misuse is solely the user's responsibility.
