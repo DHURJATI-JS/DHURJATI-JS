@@ -93,7 +93,7 @@ class Dhurjati:
 <a href="https://github.com/DHURJATI-JS/neuronyx-ai-personal-assistant"><img src="https://repository-images.githubusercontent.com/1492752676/e6c134a0-9980-4d94-a32c-77427a95ecaf" alt="NEURONYX" width="100%"></a>
 <h4><a href="https://github.com/DHURJATI-JS/neuronyx-ai-personal-assistant">NEURONYX</a></h4>
 NEURONYX is a self-hosted AI personal assistant accessible via chat, voice, terminal, or VR.<br><br>
-<sub>🕒 Updated 11 Dec 2026 · ⭐ <a href="https://github.com/DHURJATI-JS/neuronyx-ai-personal-assistant/stargazers">1 star</a> · 🍴 <a href="https://github.com/DHURJATI-JS/neuronyx-ai-personal-assistant/forks">0 forks</a></sub>
+<sub>🕒 Updated 12 Dec 2026 · ⭐ <a href="https://github.com/DHURJATI-JS/neuronyx-ai-personal-assistant/stargazers">1 star</a> · 🍴 <a href="https://github.com/DHURJATI-JS/neuronyx-ai-personal-assistant/forks">0 forks</a></sub>
 </td>
 <td width="50%" valign="top">
 <h3>🔥 Most popular</h3>
@@ -285,13 +285,6 @@ An AI companion for intrusive thoughts, OCD and anxiety: thought dissection, an 
 A companion for people living with dementia: a friendly animated face, reminders, stories and games, face or fingerprint login, and caregiver alerts.<br><br>
 <img src="https://img.shields.io/badge/Gemma%203-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemma 3"> <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" alt="vLLM"> <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO">
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/DHURJATI-JS/ocr-alphabet-detection"><img src="https://repository-images.githubusercontent.com/1458483289/bff7fca6-fcd5-4ca3-842b-1433256bb335" alt="Fingerspelling OCR" width="100%"></a>
-<h3><a href="https://github.com/DHURJATI-JS/ocr-alphabet-detection">🤟 Fingerspelling OCR</a></h3>
-<sub>⭐ <a href="https://github.com/DHURJATI-JS/ocr-alphabet-detection/stargazers">6 stars</a> · 🍴 <a href="https://github.com/DHURJATI-JS/ocr-alphabet-detection/forks">0 forks</a></sub><br><br>
-Webcam fingerspelling (ISL/ASL) and printed-letter OCR to text, with user-taught signs. <i>Still in development.</i><br><br>
-<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square" alt="MediaPipe"> <img src="https://img.shields.io/badge/Tesseract-3c3c3c?style=flat-square" alt="Tesseract"> <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO">
-</td>
 </tr>
 </table>
 
@@ -326,6 +319,13 @@ Who&#x27;s Lying? is a 3D AI role-play game designed to train police command in 
 <sub>⭐ <a href="https://github.com/DHURJATI-JS/fastapi-jinja-boilerplate/stargazers">1 star</a> · 🍴 <a href="https://github.com/DHURJATI-JS/fastapi-jinja-boilerplate/forks">0 forks</a></sub><br><br>
 This is a secure-by-default boilerplate for building FastAPI applications with Jinja2 templating. It includes features like rate limiting, CSRF protection, and integration with PostgreSQL, Redis, and ClamAV.<br><br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Jinja2-B41717?style=flat-square&logo=jinja&logoColor=white" alt="Jinja2"> <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/DHURJATI-JS/ocr-alphabet-detection"><img src="https://repository-images.githubusercontent.com/1458483289/bff7fca6-fcd5-4ca3-842b-1433256bb335" alt="Fingerspelling OCR" width="100%"></a>
+<h3><a href="https://github.com/DHURJATI-JS/ocr-alphabet-detection">🤟 Fingerspelling OCR</a></h3>
+<sub>⭐ <a href="https://github.com/DHURJATI-JS/ocr-alphabet-detection/stargazers">6 stars</a> · 🍴 <a href="https://github.com/DHURJATI-JS/ocr-alphabet-detection/forks">0 forks</a></sub><br><br>
+Webcam fingerspelling (ISL/ASL) and printed-letter OCR to text, with user-taught signs. <i>Still in development.</i><br><br>
+<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square" alt="MediaPipe"> <img src="https://img.shields.io/badge/Tesseract-3c3c3c?style=flat-square" alt="Tesseract"> <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO">
 </td>
 </tr>
 </table>
