@@ -266,8 +266,8 @@ KisanSetu is a web application designed to connect farm workers, owners, and buy
 <a href="https://github.com/DHURJATI-JS/critical-thinking-enhancer"><img src="https://repository-images.githubusercontent.com/1459304142/41a9fd15-b616-45a0-9df8-afdd2aa103b0" alt="Critical Thinking Enhancer" width="100%"></a>
 <h3><a href="https://github.com/DHURJATI-JS/critical-thinking-enhancer">💡 Critical Thinking Enhancer</a></h3>
 <sub>⭐ <a href="https://github.com/DHURJATI-JS/critical-thinking-enhancer/stargazers">7 stars</a> · 🍴 <a href="https://github.com/DHURJATI-JS/critical-thinking-enhancer/forks">0 forks</a></sub><br><br>
-Critical Thinking Enhancer: a local-first cognitive trainer for student developers, with a talking Socratic AI coach, Qwen-coder challenges and hidden-bug hunts in your own code.<br><br>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
+Critical Thinking Enhancer is a local-first tool designed to improve logic, analytical, and critical thinking skills for student developers.<br><br>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"> <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" alt="vLLM">
 </td>
 </tr>
 <tr>
@@ -360,7 +360,7 @@ Webcam fingerspelling (ISL/ASL) and printed-letter OCR to text, with user-taught
 <!-- STACK:START -->
 **Also used in my projects**
 
-<img src="https://img.shields.io/badge/3D%20Game-1a1b27?style=for-the-badge" alt="3D Game"> <img src="https://img.shields.io/badge/AMD-1a1b27?style=for-the-badge" alt="AMD"> <img src="https://img.shields.io/badge/Browser--based-1a1b27?style=for-the-badge" alt="Browser-based"> <img src="https://img.shields.io/badge/ClamAV-1a1b27?style=for-the-badge" alt="ClamAV"> <img src="https://img.shields.io/badge/FLUX-1a1b27?style=for-the-badge" alt="FLUX"> <img src="https://img.shields.io/badge/NVIDIA-1a1b27?style=for-the-badge" alt="NVIDIA"> <img src="https://img.shields.io/badge/Qwen-1a1b27?style=for-the-badge" alt="Qwen"> <img src="https://img.shields.io/badge/WebXR-1a1b27?style=for-the-badge" alt="WebXR">
+<img src="https://img.shields.io/badge/3D%20Game-1a1b27?style=for-the-badge" alt="3D Game"> <img src="https://img.shields.io/badge/AMD-1a1b27?style=for-the-badge" alt="AMD"> <img src="https://img.shields.io/badge/Browser--based-1a1b27?style=for-the-badge" alt="Browser-based"> <img src="https://img.shields.io/badge/ClamAV-1a1b27?style=for-the-badge" alt="ClamAV"> <img src="https://img.shields.io/badge/FLUX-1a1b27?style=for-the-badge" alt="FLUX"> <img src="https://img.shields.io/badge/NVIDIA-1a1b27?style=for-the-badge" alt="NVIDIA"> <img src="https://img.shields.io/badge/Piper%20TTS-1a1b27?style=for-the-badge" alt="Piper TTS"> <img src="https://img.shields.io/badge/Qwen-1a1b27?style=for-the-badge" alt="Qwen"> <img src="https://img.shields.io/badge/Web%20Audio%20analyser-1a1b27?style=for-the-badge" alt="Web Audio analyser"> <img src="https://img.shields.io/badge/WebXR-1a1b27?style=for-the-badge" alt="WebXR">
 <!-- STACK:END -->
 
 ---
