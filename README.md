@@ -90,10 +90,10 @@ class Dhurjati:
 <tr>
 <td width="50%" valign="top">
 <h3>🆕 Latest work</h3>
-<a href="https://github.com/DHURJATI-JS/fastapi-jinja-boilerplate"><img src="https://repository-images.githubusercontent.com/1490472897/cf5a6e8c-a48e-4f6e-8880-939a6f137aad" alt="FastAPI Jinja2 Boilerplate" width="100%"></a>
-<h4><a href="https://github.com/DHURJATI-JS/fastapi-jinja-boilerplate">FastAPI Jinja2 Boilerplate</a></h4>
-This is a secure-by-default boilerplate for building FastAPI applications with Jinja2 templating.<br><br>
-<sub>🕒 Updated 16 Dec 2026 · ⭐ <a href="https://github.com/DHURJATI-JS/fastapi-jinja-boilerplate/stargazers">1 star</a> · 🍴 <a href="https://github.com/DHURJATI-JS/fastapi-jinja-boilerplate/forks">0 forks</a></sub>
+<a href="https://github.com/DHURJATI-JS/neuronyx-ai-personal-assistant"><img src="https://repository-images.githubusercontent.com/1492752676/e6c134a0-9980-4d94-a32c-77427a95ecaf" alt="NEURONYX" width="100%"></a>
+<h4><a href="https://github.com/DHURJATI-JS/neuronyx-ai-personal-assistant">NEURONYX</a></h4>
+NEURONYX is a self-hosted AI personal assistant accessible via chat, voice, terminal, or VR.<br><br>
+<sub>🕒 Updated 19 Dec 2026 · ⭐ <a href="https://github.com/DHURJATI-JS/neuronyx-ai-personal-assistant/stargazers">1 star</a> · 🍴 <a href="https://github.com/DHURJATI-JS/neuronyx-ai-personal-assistant/forks">0 forks</a></sub>
 </td>
 <td width="50%" valign="top">
 <h3>🔥 Most popular</h3>
