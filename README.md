@@ -1,3 +1,5 @@
+<a id="readme-top"></a>
+
 <!-- Header -->
 <h1><strong align="left">After watching this where are you going? Bingo?</strong></h1>
 
@@ -17,6 +19,16 @@
   <a href="mailto:dhurjatisharma2010@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-bb9af7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/DHURJATI-JS?tab=followers"><img src="https://img.shields.io/github/followers/DHURJATI-JS?style=for-the-badge&logo=github&label=Followers&color=1a1b27" alt="Followers"></a>
 </p>
+
+<!-- Quick links: each one jumps to a section below -->
+<p align="center"><sub>
+  <a href="#-about-me">🧠 About me</a> &nbsp;·&nbsp;
+  <a href="#-ai-projects">🤖 AI projects</a> &nbsp;·&nbsp;
+  <a href="#️-tech-stack">🛠️ Tech stack</a> &nbsp;·&nbsp;
+  <a href="#-github-activity">📈 GitHub activity</a> &nbsp;·&nbsp;
+  <a href="#️-disclaimer">⚖️ Disclaimer</a> &nbsp;·&nbsp;
+  <a href="#readme-end">⬇️ Jump to the end</a>
+</sub></p>
 
 ---
 
@@ -339,28 +351,24 @@ Webcam fingerspelling (ISL/ASL) and printed-letter OCR to text, with user-taught
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py,js,html,css,bash,powershell" alt="Python, JavaScript, HTML, CSS, Bash, PowerShell">
+<img src="readme/stack/python.svg" alt="Python" height="32"> <img src="readme/stack/javascript.svg" alt="JavaScript" height="32"> <img src="readme/stack/html.svg" alt="HTML" height="32"> <img src="readme/stack/css.svg" alt="CSS" height="32"> <img src="readme/stack/bash.svg" alt="Bash" height="32"> <img src="readme/stack/powershell.svg" alt="PowerShell" height="32">
 
 **Backend, data & web**
 
-<img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,redis,nginx,tailwind,bootstrap" alt="FastAPI, Flask, PostgreSQL, Redis, Nginx, Tailwind CSS, Bootstrap">
-
-<img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector"> <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"> <img src="https://img.shields.io/badge/Jinja2-B41717?style=for-the-badge&logo=jinja&logoColor=white" alt="Jinja2"> <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO"> <img src="https://img.shields.io/badge/Server--Sent%20Events-1a1b27?style=for-the-badge" alt="Server-Sent Events">
+<img src="readme/stack/fastapi.svg" alt="FastAPI" height="32"> <img src="readme/stack/flask.svg" alt="Flask" height="32"> <img src="readme/stack/postgresql.svg" alt="PostgreSQL" height="32"> <img src="readme/stack/pgvector.svg" alt="pgvector" height="32"> <img src="readme/stack/redis.svg" alt="Redis" height="32"> <img src="readme/stack/sqlalchemy.svg" alt="SQLAlchemy" height="32"> <img src="readme/stack/jinja2.svg" alt="Jinja2" height="32"> <img src="readme/stack/socketio.svg" alt="Socket.IO" height="32"> <img src="readme/stack/sse.svg" alt="Server-Sent Events" height="32"> <img src="readme/stack/nginx.svg" alt="NGINX" height="32"> <img src="readme/stack/tailwindcss.svg" alt="Tailwind CSS" height="32"> <img src="readme/stack/bootstrap.svg" alt="Bootstrap" height="32">
 
 **AI & machine learning**
 
-<img src="https://img.shields.io/badge/Gemma%203-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemma 3"> <img src="https://img.shields.io/badge/llama.cpp-1a1b27?style=for-the-badge" alt="llama.cpp"> <img src="https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge" alt="vLLM"> <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"> <img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude API"> <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API"> <img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Whisper"> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge" alt="MediaPipe"> <img src="https://img.shields.io/badge/Tesseract%20OCR-3c3c3c?style=for-the-badge" alt="Tesseract OCR"> <img src="https://img.shields.io/badge/Apple%20Vision-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Apple Vision"> <img src="https://img.shields.io/badge/Kokoro%20TTS-6A5ACD?style=for-the-badge" alt="Kokoro TTS">
+<img src="readme/stack/gemma3.svg" alt="Gemma 3" height="32"> <img src="readme/stack/llamacpp.svg" alt="llama.cpp" height="32"> <img src="readme/stack/vllm.svg" alt="vLLM" height="32"> <img src="readme/stack/ollama.svg" alt="Ollama" height="32"> <img src="readme/stack/claude-api.svg" alt="Claude API" height="32"> <img src="readme/stack/openai-api.svg" alt="OpenAI API" height="32"> <img src="readme/stack/whisper.svg" alt="Whisper" height="32"> <img src="readme/stack/opencv.svg" alt="OpenCV" height="32"> <img src="readme/stack/mediapipe.svg" alt="MediaPipe" height="32"> <img src="readme/stack/tesseract.svg" alt="Tesseract OCR" height="32"> <img src="readme/stack/apple-vision.svg" alt="Apple Vision" height="32"> <img src="readme/stack/kokoro.svg" alt="Kokoro TTS" height="32">
 
 **Platforms, DevOps & tools**
 
-<img src="https://skillicons.dev/icons?i=linux,arch,apple,windows,docker,git,github,githubactions,vercel,cloudflare,vscode" alt="Linux, Arch, macOS, Windows, Docker, Git, GitHub, GitHub Actions, Vercel, Cloudflare, VS Code">
-
-<img src="https://img.shields.io/badge/Locust-load%20testing-2E7D32?style=for-the-badge" alt="Locust"> <img src="https://img.shields.io/badge/ChatGPT-assistant-74aa9c?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"> <img src="https://img.shields.io/badge/Claude-assistant-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude">
+<img src="readme/stack/linux.svg" alt="Linux" height="32"> <img src="readme/stack/archlinux.svg" alt="Arch Linux" height="32"> <img src="readme/stack/macos.svg" alt="macOS" height="32"> <img src="readme/stack/windows.svg" alt="Windows" height="32"> <img src="readme/stack/docker.svg" alt="Docker" height="32"> <img src="readme/stack/git.svg" alt="Git" height="32"> <img src="readme/stack/github.svg" alt="GitHub" height="32"> <img src="readme/stack/github-actions.svg" alt="GitHub Actions" height="32"> <img src="readme/stack/vercel.svg" alt="Vercel" height="32"> <img src="readme/stack/cloudflare.svg" alt="Cloudflare" height="32"> <img src="readme/stack/vscode.svg" alt="VS Code" height="32"> <img src="readme/stack/locust.svg" alt="Locust (load testing)" height="32"> <img src="readme/stack/chatgpt.svg" alt="ChatGPT (assistant)" height="32"> <img src="readme/stack/claude.svg" alt="Claude (assistant)" height="32">
 
 <!-- STACK:START -->
 **Also used in my projects**
 
-<img src="https://img.shields.io/badge/3D%20Game-1a1b27?style=for-the-badge" alt="3D Game"> <img src="https://img.shields.io/badge/AMD-1a1b27?style=for-the-badge" alt="AMD"> <img src="https://img.shields.io/badge/Browser--based-1a1b27?style=for-the-badge" alt="Browser-based"> <img src="https://img.shields.io/badge/ClamAV-1a1b27?style=for-the-badge" alt="ClamAV"> <img src="https://img.shields.io/badge/FLUX-1a1b27?style=for-the-badge" alt="FLUX"> <img src="https://img.shields.io/badge/NVIDIA-1a1b27?style=for-the-badge" alt="NVIDIA"> <img src="https://img.shields.io/badge/Piper%20TTS-1a1b27?style=for-the-badge" alt="Piper TTS"> <img src="https://img.shields.io/badge/Qwen-1a1b27?style=for-the-badge" alt="Qwen"> <img src="https://img.shields.io/badge/Web%20Audio%20analyser-1a1b27?style=for-the-badge" alt="Web Audio analyser"> <img src="https://img.shields.io/badge/WebXR-1a1b27?style=for-the-badge" alt="WebXR">
+<img src="readme/stack/amd.svg" alt="AMD" height="32"> <img src="readme/stack/clamav.svg" alt="ClamAV" height="32"> <img src="readme/stack/flux.svg" alt="FLUX" height="32"> <img src="readme/stack/nvidia.svg" alt="NVIDIA" height="32"> <img src="readme/stack/piper.svg" alt="Piper TTS" height="32"> <img src="readme/stack/qwen.svg" alt="Qwen" height="32"> <img src="readme/stack/web-audio.svg" alt="Web Audio API" height="32"> <img src="readme/stack/webxr.svg" alt="WebXR" height="32">
 <!-- STACK:END -->
 
 ---
@@ -400,6 +408,9 @@ Webcam fingerspelling (ISL/ASL) and printed-letter OCR to text, with user-taught
 
 ## ⚖️ Disclaimer
 
+> [!IMPORTANT]
+> **Licences can change at any time.** I may change the licence of any of my projects whenever I choose, without notice. Always check the current LICENSE in each repository before you use, copy, change or share its code.
+
 - **Not meant to hurt anyone.** My projects, and everything on this profile, are strictly not meant to hurt, offend or target any person, group, community, religion or culture, or anyone's sentiments.
 - **Use at your own risk.** Everything is shared "as is", without any warranty. Whoever uses, runs, deploys, changes or relies on my code, apps or their output does so at their own risk, and the sole responsibility for that use lies with them. To the fullest extent the law allows, I am not responsible or liable for any loss, damage, claim or cost that comes from it, including data loss, security incidents, downtime, third-party bills or misuse.
 - **AI can be wrong.** Many of my projects use AI models, and their output can be inaccurate, incomplete, biased or out of date. Check it before you act on it. Nothing here is medical, mental-health, legal, financial or security advice, and no project replaces a qualified professional.
@@ -418,9 +429,12 @@ Webcam fingerspelling (ISL/ASL) and printed-letter OCR to text, with user-taught
 <p align="center">
   <a href="https://my-website-three-mu-29.vercel.app/">🌐 Portfolio</a> ·
   <a href="mailto:dhurjatisharma2010@gmail.com">📫 Email</a> ·
-  <a href="https://github.com/DHURJATI-JS?tab=repositories">📦 Repositories</a>
+  <a href="https://github.com/DHURJATI-JS?tab=repositories">📦 Repositories</a> ·
+  <a href="#readme-top">⬆️ Back to top</a>
 </p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:302b63,100:0f0c29&height=120&section=footer" alt="" width="100%">
 </p>
+
+<a id="readme-end"></a>

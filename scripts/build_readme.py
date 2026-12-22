@@ -23,7 +23,9 @@ every public repo) and /api/research, and rewrites these marked regions of READM
                                                       categories from the site's /admin, e.g. Games,
                                                       get their own group), "Other" always last
   <!-- STACK:START -->    ... <!-- STACK:END -->      tools used in projects that the
-                                                      hand-written tech stack doesn't list yet
+                                                      hand-written tech stack doesn't list yet, each
+                                                      as a chip (logo + name) from readme/stack/; a
+                                                      tool without a chip gets a plain name badge
 
 Every project shows its stars and forks (linked to its stargazers / forks page on GitHub): live
 counts from GitHub's public API, read with the workflow's built-in GITHUB_TOKEN (no personal token);
@@ -132,6 +134,38 @@ IN_STACK = {
     "cloudflare", "vercel", "githubapi", "locust",
 }
 
+# Tech-stack chips: the tool's logo and its proper name in one small picture, readme/stack/<file>.
+# Logos from devicon (MIT), simple-icons (CC0-1.0) and Lobe Icons (MIT); see readme/stack/README.md.
+# canonical key -> (file, name)
+STACK_DIR = "readme/stack"
+STACK_CHIPS: dict[str, tuple[str, str]] = {
+    "python": ("python.svg", "Python"), "javascript": ("javascript.svg", "JavaScript"),
+    "html": ("html.svg", "HTML"), "css": ("css.svg", "CSS"), "bash": ("bash.svg", "Bash"),
+    "powershell": ("powershell.svg", "PowerShell"), "fastapi": ("fastapi.svg", "FastAPI"),
+    "flask": ("flask.svg", "Flask"), "postgresql": ("postgresql.svg", "PostgreSQL"),
+    "pgvector": ("pgvector.svg", "pgvector"), "redis": ("redis.svg", "Redis"),
+    "sqlalchemy": ("sqlalchemy.svg", "SQLAlchemy"), "jinja2": ("jinja2.svg", "Jinja2"),
+    "socketio": ("socketio.svg", "Socket.IO"), "sse": ("sse.svg", "Server-Sent Events"),
+    "nginx": ("nginx.svg", "NGINX"), "tailwind": ("tailwindcss.svg", "Tailwind CSS"),
+    "bootstrap": ("bootstrap.svg", "Bootstrap"), "gemma3": ("gemma3.svg", "Gemma 3"),
+    "llamacpp": ("llamacpp.svg", "llama.cpp"), "vllm": ("vllm.svg", "vLLM"), "ollama": ("ollama.svg", "Ollama"),
+    "openai": ("openai-api.svg", "OpenAI API"), "whisper": ("whisper.svg", "Whisper"),
+    "opencv": ("opencv.svg", "OpenCV"), "mediapipe": ("mediapipe.svg", "MediaPipe"),
+    "tesseract": ("tesseract.svg", "Tesseract OCR"), "applevision": ("apple-vision.svg", "Apple Vision"),
+    "kokoro": ("kokoro.svg", "Kokoro TTS"), "linux": ("linux.svg", "Linux"), "macos": ("macos.svg", "macOS"),
+    "windows": ("windows.svg", "Windows"), "docker": ("docker.svg", "Docker"),
+    "cloudflare": ("cloudflare.svg", "Cloudflare"), "vercel": ("vercel.svg", "Vercel"),
+    "locust": ("locust.svg", "Locust"), "amd": ("amd.svg", "AMD"), "clamav": ("clamav.svg", "ClamAV"),
+    "flux": ("flux.svg", "FLUX"), "nvidia": ("nvidia.svg", "NVIDIA"), "piper": ("piper.svg", "Piper TTS"),
+    "pipertts": ("piper.svg", "Piper TTS"), "qwen": ("qwen.svg", "Qwen"),
+    "webaudio": ("web-audio.svg", "Web Audio API"), "webaudioapi": ("web-audio.svg", "Web Audio API"),
+    "webaudioanalyser": ("web-audio.svg", "Web Audio API"), "webxr": ("webxr.svg", "WebXR"),
+}
+
+# What the site's AI says about a project rather than a tool it uses ("3D Game", "Browser-based"):
+# still shown on the project cards, but not listed as tools in the tech stack.
+NOT_TOOLS = {"3dgame", "browserbased"}
+
 AI_TOOLS = {"gemma", "gemma3", "llamacpp", "vllm", "ollama", "claude", "openai", "whisper", "mediapipe",
             "tesseract", "opencv", "applevision", "kokoro"}
 AI_WORDS = re.compile(r"\b(AI|LLMs?|machine learning|neural|GPT|Gemma|RAG)\b")
@@ -164,6 +198,15 @@ def badge(key: str, style: str = "flat-square", fallback_label: str = "") -> str
     logo_part = f"&logo={logo}&logoColor=white" if logo else ""
     return (f'<img src="https://img.shields.io/badge/{text}-{colour}?style={style}{logo_part}" '
             f'alt="{html.escape(label)}">')
+
+
+def stack_chip(key: str, fallback_label: str = "") -> str:
+    """A tech-stack chip (logo + name) from readme/stack/; a plain name badge if there is no chip for it yet."""
+    chip = STACK_CHIPS.get(key)
+    if not chip:
+        return badge(key, "for-the-badge", fallback_label=fallback_label)
+    file, label = chip
+    return f'<img src="{STACK_DIR}/{file}" alt="{html.escape(label)}" height="32">'
 
 
 def card_tech(project: dict) -> list[tuple[str, str]]:
@@ -392,12 +435,12 @@ def render_stack_extras(projects: list[dict]) -> str:
     for p in projects:
         for name in p.get("tech") or []:
             key = canon(str(name))
-            if key and key not in IGNORE and key not in IN_STACK and key not in extra:
+            if key and key not in IGNORE and key not in NOT_TOOLS and key not in IN_STACK and key not in extra:
                 extra[key] = str(name)
     if not extra:
         return ""
-    badges = " ".join(badge(k, "for-the-badge", fallback_label=orig) for k, orig in sorted(extra.items()))
-    return f"**Also used in my projects**\n\n{badges}"
+    chips = " ".join(stack_chip(k, fallback_label=orig) for k, orig in sorted(extra.items()))
+    return f"**Also used in my projects**\n\n{chips}"
 
 
 def replace_region(text: str, name: str, body: str) -> str:
